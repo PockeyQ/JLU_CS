@@ -5,8 +5,8 @@
 <img src="https://img.shields.io/badge/吉林大学-计算机学院-9C27B0?style=for-the-badge" alt="吉林大学"/>
 <img src="https://img.shields.io/badge/课程评测-2026版-00BCD4?style=for-the-badge" alt="课程评测"/>
 <img src="https://img.shields.io/badge/计院生存-指北-4CAF50?style=for-the-badge" alt="生存指北"/>
-<img src="https://img.shields.io/github/stars/WilliamPockey/JLU_CS?style=for-the-badge&color=FFB300&logo=github" alt="Stars"/>
-<img src="https://img.shields.io/github/forks/WilliamPockey/JLU_CS?style=for-the-badge&color=FF5722&logo=github" alt="Forks"/>
+<img src="https://img.shields.io/github/stars/PockeyQ/JLU_CS?style=for-the-badge&color=FFB300&logo=github" alt="Stars"/>
+<img src="https://img.shields.io/github/forks/PockeyQ/JLU_CS?style=for-the-badge&color=FF5722&logo=github" alt="Forks"/>
 
 <br/>
 
@@ -16,9 +16,9 @@
 
 <br/>
 
-### 🌐 [**点我进入网页版生存指南 →**](https://williampockey.github.io/JLU_CS/)
+### 🌐 [**点我进入网页版生存指南 →**](https://pockeyq.github.io/JLU_CS/)
 
-[![Web](https://img.shields.io/badge/网页版-在线浏览-4fa88f?style=for-the-badge&logo=githubpages&logoColor=white)](https://williampockey.github.io/JLU_CS/)
+[![Web](https://img.shields.io/badge/网页版-在线浏览-4fa88f?style=for-the-badge&logo=githubpages&logoColor=white)](https://pockeyq.github.io/JLU_CS/)
 
 > 小清新排版 · 课程搜索 / 多维筛选 / 收藏选课单 · 手机端同样好用(Vibe Coding还是太好用了🤗)
 
@@ -32,8 +32,8 @@
 
 | 🌐 网页版 | 🏠 序章 | 📚 课程速查 | 🧭 生存指北 | 🎯 考研专区 | 📦 其他资料 |
 |:---:|:---:|:---:|:---:|:---:|:---:|
-| [课程速查](https://williampockey.github.io/JLU_CS/#courses) | [前言](#-前言) | [大一](#-大一) | [指北目录](#-吉大计院生存指北) | [考研经验](#-第六章-闭关修炼指南当考研教室的灯亮成永夜时) | [开源资料](#-其他资料) |
-| [考研专区](https://williampockey.github.io/JLU_CS/#kaoyan) | [备注](#-备注) | [大二](#-大二) | [AI入门](#-第五章-副本选择困难症机器学习-or-深度学习是什么是好吃的吗) | [复试指南](#11复试如何准备) | [Issues反馈](#-前言) |
+| [课程速查](https://pockeyq.github.io/JLU_CS/#courses) | [前言](#-前言) | [大一](#-大一) | [指北目录](#-吉大计院生存指北) | [考研经验](#-第六章-闭关修炼指南当考研教室的灯亮成永夜时) | [开源资料](#-其他资料) |
+| [考研专区](https://pockeyq.github.io/JLU_CS/#kaoyan) | [备注](#-备注) | [大二](#-大二) | [AI入门](#-第五章-副本选择困难症机器学习-or-深度学习是什么是好吃的吗) | [复试指南](#11复试如何准备) | [Issues反馈](#-前言) |
 
 </div>
 
@@ -75,7 +75,7 @@
 ### 🔗 关注作者
 
 [![CSDN](https://img.shields.io/badge/CSDN-@苏子寒-FC5531?style=for-the-badge&logo=csdn&logoColor=white)](https://blog.csdn.net/m0_62890769?type=blog)
-[![GitHub](https://img.shields.io/badge/GitHub-WilliamPockey-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/WilliamPockey)
+[![GitHub](https://img.shields.io/badge/GitHub-PockeyQ-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/PockeyQ)
 
 *更多生存技巧会在 CSDN 主页更新* 🤗
 
@@ -365,7 +365,7 @@
 
 **期末考试形式**: 做项目并答辩,没记错的话优秀、中等、及格的名额是相对固定的。并且**不是一个组一个分,而是区分到个人**。也就是说,你如果想拿个高分,最好项目的需求全部实现且在你的小组工作量中占据比较大的份额
 
-**个人建议**: 应该可以算步入大学以来第一个正经的小组作业,在这里你将邂逅各式各样(?)的队友。难度不算大,竞争也不算大。认真做完分就不会低了,如果你特别特别想拿 90 以上并且怕自己仅仅完成项目需求无法在众人之间突出时,可以考虑实现 UI 效果,即实现一个交互界面。可以考虑使用 Easy-X(可以参考我的仓库 [基于Easy-X的超市管理系统](https://github.com/WilliamPockey/Supermarket-Management-System),但我的仓库年久失修,环境需要使用 VS 自己配置 Easy-X,建议如果想使用 Easy-X 但碰到有什么不会的才参考)、PyQT 等。**但注意链表部分,即后端必须用 C 语言实现(课程要求)**
+**个人建议**: 应该可以算步入大学以来第一个正经的小组作业,在这里你将邂逅各式各样(?)的队友。难度不算大,竞争也不算大。认真做完分就不会低了,如果你特别特别想拿 90 以上并且怕自己仅仅完成项目需求无法在众人之间突出时,可以考虑实现 UI 效果,即实现一个交互界面。可以考虑使用 Easy-X(可以参考我的仓库 [基于Easy-X的超市管理系统](https://github.com/PockeyQ/Supermarket-Management-System),但我的仓库年久失修,环境需要使用 VS 自己配置 Easy-X,建议如果想使用 Easy-X 但碰到有什么不会的才参考)、PyQT 等。**但注意链表部分,即后端必须用 C 语言实现(课程要求)**
 
 ---
 
@@ -1727,9 +1727,9 @@ docs/                        # GitHub Pages 站点根目录
 
 ### 右上角点个 **Star** 吧! 🥰
 
-<sub>Made with 💕 by <a href="https://github.com/WilliamPockey">WilliamPockey</a></sub>
+<sub>Made with 💕 by <a href="https://github.com/PockeyQ">PockeyQ</a></sub>
 
-<sub>如果本文与实际有差异,欢迎在 <a href="https://github.com/WilliamPockey/JLU_CS/issues">Issue</a> 指正 💬</sub>
+<sub>如果本文与实际有差异,欢迎在 <a href="https://github.com/PockeyQ/JLU_CS/issues">Issue</a> 指正 💬</sub>
 
 </div>
 
